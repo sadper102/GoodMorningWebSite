@@ -1,0 +1,110 @@
+.faqSection {
+  background-color: var(--bg-secondary);
+}
+
+.header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 48px auto;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--color-accent);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.title {
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background-color: var(--color-yellow);
+  margin: 0 auto 20px auto;
+  border-radius: var(--radius-full);
+}
+
+.desc {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+/* Accordion */
+.accordion {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.accordionItem {
+  background-color: #ffffff;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.activeItem {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.questionBtn {
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.questionBtn:hover {
+  background-color: var(--bg-secondary);
+}
+
+.questionText {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.toggleIcon {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  line-height: 1;
+  transition: transform var(--transition-normal);
+}
+
+.activeItem .toggleIcon {
+  color: var(--color-yellow-hover);
+}
+
+.answerWrapper {
+  overflow: hidden;
+  transition: max-height var(--transition-normal) cubic-bezier(0, 1, 0, 1);
+}
+
+.answerContent {
+  padding: 0 24px 20px 24px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  border-top: 1px solid rgba(10, 126, 210, 0.04);
+}
