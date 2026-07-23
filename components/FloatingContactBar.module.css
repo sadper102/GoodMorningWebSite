@@ -1,0 +1,73 @@
+.floatingBar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border-color);
+  box-shadow: 0 -4px 20px rgba(10, 126, 210, 0.12);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 12px;
+  gap: 8px;
+}
+
+@media (min-width: 992px) {
+  .floatingBar {
+    display: none; /* Only visible on mobile & tablet devices */
+  }
+}
+
+.actionBtn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition-normal);
+  white-space: nowrap;
+}
+
+.callBtn {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(10, 126, 210, 0.25);
+}
+
+.callBtn:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.grabBtn {
+  background-color: #00b14f;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 177, 79, 0.25);
+}
+
+.grabBtn:hover {
+  background-color: #009643;
+}
+
+.linemanBtn {
+  background-color: #06c755;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(6, 199, 85, 0.25);
+}
+
+.linemanBtn:hover {
+  background-color: #05b04b;
+}
+
+.icon {
+  font-size: 1rem;
+}

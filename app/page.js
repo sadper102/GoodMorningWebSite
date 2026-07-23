@@ -6,6 +6,8 @@ import Navbar from "@/components/Navbar";
 import MenuSection from "@/components/MenuSection";
 import Gallery from "@/components/Gallery";
 import FaqSection from "@/components/FaqSection";
+import StoreStatusBadge from "@/components/StoreStatusBadge";
+import FloatingContactBar from "@/components/FloatingContactBar";
 import styles from "./page.module.css";
 
 const REVIEWS = [
@@ -134,6 +136,9 @@ export default function Home() {
         <section id="hero" className={styles.hero}>
           <div className={`${styles.heroContainer} container`}>
             <div className={styles.heroTextCol}>
+              <div style={{ marginBottom: "16px" }}>
+                <StoreStatusBadge />
+              </div>
               <span className={styles.heroTagline}>กู๊ดมอร์นิ่ง (Good Morning)</span>
               <h1 className={styles.heroTitle}>
                 อร่อยปรุงร้อนสดใหม่ <br />
@@ -471,6 +476,8 @@ export default function Home() {
           <p>© {new Date().getFullYear()} Good Morning By Aom. All Rights Reserved. Call: 065-098-9542.</p>
         </div>
       </footer>
+
+      <FloatingContactBar />
     </>
   );
 }
